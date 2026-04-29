@@ -1,0 +1,80 @@
+{"time":"2026-04-26T20:08:43.915698505-05:00","level":"INFO","msg":"failed login","ip":"192.168.1.1","status":403}
+{"time":"2026-04-26T20:08:43.915916586-05:00","level":"WARN","msg":"failed login","ip":"192.168.1.1","status":403}
+{"time":"2026-04-26T20:08:43.91593698-05:00","level":"ERROR","msg":"failed login","ip":"192.168.1.1","status":403}
+{"time":"2026-04-27T11:49:17.16504477-05:00","level":"INFO","msg":"failed login","ip":"192.168.1.1","status":403}
+{"time":"2026-04-27T11:49:17.165228258-05:00","level":"WARN","msg":"failed login","ip":"192.168.1.1","status":403}
+{"time":"2026-04-27T11:49:17.165242938-05:00","level":"ERROR","msg":"failed login","ip":"192.168.1.1","status":403}
+{"time":"2026-04-27T11:49:30.269679296-05:00","level":"INFO","msg":"failed login","ip":"192.168.1.1","status":403}
+{"time":"2026-04-27T11:49:30.269896278-05:00","level":"WARN","msg":"failed login","ip":"192.168.1.1","status":403}
+{"time":"2026-04-27T11:49:30.269920376-05:00","level":"ERROR","msg":"failed login","ip":"192.168.1.1","status":403}
+{"time":"2026-04-27T11:50:39.501258324-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T11:52:31.400457065-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T11:56:59.728322085-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T12:24:19.692061608-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T12:25:18.6335381-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T12:36:49.855147232-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T12:39:39.760040293-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T13:49:55.946645039-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T13:50:00.716289295-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T13:50:23.722488092-05:00","level":"INFO","msg":"Error opening video file:","!BADKEY":"open video.mp4: no such file or directory"}
+{"time":"2026-04-27T14:36:28.99953064-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T14:37:50.222089201-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T14:39:44.607403517-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T14:40:01.722326843-05:00","level":"INFO","msg":"Error opening video file:","!BADKEY":"open /home/developer/Documents/Ticao01.avi: no such file or directory"}
+{"time":"2026-04-27T14:40:42.328783491-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T14:45:01.778267099-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T14:46:35.693404263-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T14:48:51.795322041-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T19:57:09.056856801-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T19:57:46.88494473-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T19:59:45.237079481-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T19:59:52.633675924-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T20:00:15.254919737-05:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/book/mp4/IRCOMP1024_APR22.mp4","size":212834792,"mime":"video/mp4"}
+{"time":"2026-04-27T20:01:05.68460399-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T20:01:27.525603664-05:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/TiCao01.avi","size":150378496,"mime":"video/vnd.avi"}
+{"time":"2026-04-27T20:02:39.16282496-05:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T20:02:49.110522979-05:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/Night In Paris.mpg","size":659753388,"mime":"video/mpeg"}
+{"time":"2026-04-27T21:15:43.51121942-04:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T21:16:01.01211181-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/TiCao01.mp4","size":149490365,"mime":"video/mp4"}
+{"time":"2026-04-27T21:18:03.764367057-04:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T21:18:10.029346231-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/TiCao02.mp4","size":154291344,"mime":"video/mp4"}
+{"time":"2026-04-27T21:18:20.089788294-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/TiCao02.mp4","size":154291344,"mime":"video/mp4"}
+{"time":"2026-04-27T21:19:01.972172296-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/TiCao02.mp4","size":154291344,"mime":"video/mp4"}
+{"time":"2026-04-27T21:19:03.328486087-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/TiCao02.mp4","size":154291344,"mime":"video/mp4"}
+{"time":"2026-04-27T21:19:08.112933007-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/TiCao02.mp4","size":154291344,"mime":"video/mp4"}
+{"time":"2026-04-27T21:19:08.498759352-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/TiCao02.mp4","size":154291344,"mime":"video/mp4"}
+{"time":"2026-04-27T21:19:32.706057297-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/TiCao02.mp4","size":154291344,"mime":"video/mp4"}
+{"time":"2026-04-27T21:19:33.152296756-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/TiCao02.mp4","size":154291344,"mime":"video/mp4"}
+{"time":"2026-04-27T21:20:01.64923331-04:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T21:20:12.034006716-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/book/mp4/IRCOMP1024_APR22.mp4","size":212834792,"mime":"video/mp4"}
+{"time":"2026-04-27T21:20:26.56284154-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/book/mp4/IRCOMP1024_APR22.mp4","size":212834792,"mime":"video/mp4"}
+{"time":"2026-04-27T21:20:29.598426787-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/book/mp4/IRCOMP1024_APR22.mp4","size":212834792,"mime":"video/mp4"}
+{"time":"2026-04-27T21:20:36.413931251-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/book/mp4/IRCOMP1024_APR22.mp4","size":212834792,"mime":"video/mp4"}
+{"time":"2026-04-27T21:20:38.477766213-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/book/mp4/IRCOMP1024_APR22.mp4","size":212834792,"mime":"video/mp4"}
+{"time":"2026-04-27T21:23:28.298870397-04:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T21:23:41.433381184-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:23:49.565466502-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:24:29.907430166-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:24:34.630693334-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:24:47.035056713-04:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T21:24:57.323735893-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:25:06.741639513-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:45:57.671818827-04:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T21:46:15.061238637-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output1.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:46:27.510296716-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output1.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:46:34.595084068-04:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T21:46:48.208744849-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output1.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:46:51.601152761-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output1.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:46:54.881891563-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output1.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:46:56.503107972-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output1.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:47:04.077680785-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output1.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:47:05.620826924-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output1.mp4","size":654159439,"mime":"video/mp4"}
+{"time":"2026-04-27T21:58:21.300333232-04:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T21:58:39.599321592-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/Night-In-Paris.mp4","size":508506631,"mime":"video/mp4"}
+{"time":"2026-04-27T22:06:00.573216229-04:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T22:06:14.694184018-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/TiCao01.mp4","size":331141997,"mime":"video/mp4"}
+{"time":"2026-04-27T22:21:37.752311226-04:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-27T22:21:56.038195541-04:00","level":"INFO","msg":"Streaming video file:","path":"/home/developer/Documents/output33.mp4","size":126188753,"mime":"video/mp4"}
+{"time":"2026-04-28T09:15:26.876056069-04:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-28T09:15:33.09632923-04:00","level":"INFO","msg":"Server started on :3000"}
+{"time":"2026-04-28T09:29:26.983964548-04:00","level":"INFO","msg":"Server started on :3000"}
